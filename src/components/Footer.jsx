@@ -89,9 +89,11 @@ function Footer() {
               className="font-bold uppercase text-sm md:text-base hover:scale-105
               transition-all duration-500"
             >
-              © 2027 Sudhanshu Moharana. All Rights Reserved.
+              © <span id="year"></span> Sudhanshu Moharana. All Rights Reserved.
             </h3>
-
+            <script>
+                document.getElementById("year").textContent = new Date().getFullYear();
+            </script>
             <p className="text-gray-400 mt-2">
               Building digital experiences that inspire.
             </p>
