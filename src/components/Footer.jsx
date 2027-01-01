@@ -89,7 +89,7 @@ function Footer() {
               className="font-bold uppercase text-sm md:text-base hover:scale-105
               transition-all duration-500"
             >
-              © 2026 Sudhanshu Moharana. All Rights Reserved.
+              © 2027 Sudhanshu Moharana. All Rights Reserved.
             </h3>
 
             <p className="text-gray-400 mt-2">
