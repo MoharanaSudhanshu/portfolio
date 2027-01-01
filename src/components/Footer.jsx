@@ -91,14 +91,14 @@ function Footer() {
             >
               © <span id="year"></span> Sudhanshu Moharana. All Rights Reserved.
             </h3>
-            <script>
-                document.getElementById("year").textContent = new Date().getFullYear();
-            </script>
+            
             <p className="text-gray-400 mt-2">
               Building digital experiences that inspire.
             </p>
           </div>
-
+          <script>
+                document.getElementById("year").textContent = new Date().getFullYear();
+            </script>
           {/* Character */}
           <div className="mt-4 md:mt-40">
             <img
